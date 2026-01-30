@@ -1,4 +1,6 @@
 *.beam
 *.ez
-/build
+*/build
+client/node_modules
+client/.lustre
 erl_crash.dump
