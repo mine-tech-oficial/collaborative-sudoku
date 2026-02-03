@@ -18,6 +18,7 @@ gleam_stdlib = ">= 0.44.0 and < 2.0.0"
 ygleam = ">= 0.8.1 and < 1.0.0"
 lustre = ">= 5.5.2 and < 6.0.0"
 gleam_yielder = ">= 1.1.0 and < 2.0.0"
+iv = ">= 1.4.1 and < 2.0.0"
 
 [dev-dependencies]
 gleeunit = ">= 1.0.0 and < 2.0.0"
@@ -28,3 +29,6 @@ typescript_declarations = true
 
 [tools.lustre.dev]
 proxy = { from = "/ws", to = "http://localhost:8000/ws"}
+
+[tools.lustre.html]
+stylesheets = [{ href = "/style.css" }]
